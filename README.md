@@ -48,3 +48,10 @@ Credit-Risk-Dashboard/
 ## Objective
 
 To transform raw banking data into meaningful financial insights through interactive visual analytics, helping stakeholders better understand customer credit behaviour and potential lending risks.
+
+## *Link* 
+https://credit-risk-profiling-financial-health-dashboard.streamlit.app/
+
+## 👩‍💻 Author
+
+**Sonal**, B.E. AI & ML, BMS College of Engineering
