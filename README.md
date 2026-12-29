@@ -34,7 +34,7 @@ Credit-Risk-Dashboard/
 ├── cleaned_train.csv
 ├── requirements.txt
 ├── README.md
-└── data_preprocessing.ipynb
+└── config.toml
 ```
 
 ## Key Insights
@@ -44,26 +44,6 @@ Credit-Risk-Dashboard/
 - Customers making only minimum payments tend to exhibit higher credit risk.
 - Unpaid debt and debt-to-income patterns provide important indicators of financial instability.
 
-## Run Locally
-
-1. Clone the repository:
-
-```bash
-git clone <repository-url>
-cd Credit-Risk-Dashboard
-```
-
-2. Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-3. Launch the Streamlit application:
-
-```bash
-streamlit run app.py
-```
 
 ## Objective
 
